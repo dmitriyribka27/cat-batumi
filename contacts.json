@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "id": "kadr",
+    "name": "КАДР",
+    "category": "партнёры",
+    "subtitle": "дизайн и печать",
+    "active": true,
+    "premium": true,
+    "premiumUntil": null,
+    "address": "Батуми, Пиросмани, 19",
+    "description": "печатаем фотографии питомцев, создаём персональные стикеры, постеры и памятные фотокарточки. также печатаем документы и полиграфию.",
+    "services": "фотографии, полароиды, стикеры, постеры, дизайн и печать",
+    "hours": "пн–сб 10:00–20:00, воскресенье выходной",
+    "whatsapp": "https://wa.me/995568997063",
+    "threads": "https://www.threads.com/@kadr.batumi",
+    "website": "https://kadr-batumi.github.io"
+  },
+  {
+    "id": "dmitriy-rybka",
+    "name": "Дмитрий Рыбка",
+    "category": "партнёры",
+    "subtitle": "разработка сайтов и дизайн",
+    "active": true,
+    "premium": true,
+    "premiumUntil": null,
+    "address": "Батуми",
+    "description": "независимый разработчик и дизайнер. создаю сайты, онлайн-каталоги и приложения для малого бизнеса, включая зоомагазины и ветеринарные клиники.",
+    "services": "сайты, каталоги, PWA, CRM, автоматизация, дизайн",
+    "telegram": "https://t.me/ribka_27",
+    "whatsapp": "https://wa.me/995568997063",
+    "instagram": "https://www.instagram.com/dmitriy_ribka/",
+    "website": "https://dmitriyribka27.github.io"
+  }
+]
