@@ -13,7 +13,8 @@
     "hours": "пн–сб 10:00–20:00, воскресенье выходной",
     "whatsapp": "https://wa.me/995568997063",
     "threads": "https://www.threads.com/@kadr.batumi",
-    "website": "https://kadr-batumi.github.io"
+    "website": "https://kadr-batumi.github.io",
+    "image": "images/kadr.jpg"
   },
   {
     "id": "dmitriy-rybka",
@@ -29,6 +30,7 @@
     "telegram": "https://t.me/ribka_27",
     "whatsapp": "https://wa.me/995568997063",
     "instagram": "https://www.instagram.com/dmitriy_ribka/",
-    "website": "https://dmitriyribka27.github.io"
+    "website": "https://dmitriyribka27.github.io",
+    "image": "images/dmitriy-rybka.jpg"
   }
 ]
